@@ -12,10 +12,10 @@ There is no longer a default export:
 
 use
 ```
-import { Helmet } from "helmet"
+import { Helmet } from "react-helmet"
 ```
 instead of
 
 ```
-import Helmet from "helmet"
+import Helmet from "react-helmet"
 ```
